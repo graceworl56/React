@@ -1,0 +1,15 @@
+.divStyle{
+  border: solid 2px black;
+  margin: 50px;
+  padding: 50px;
+  text-align: center;
+}
+.pStyle{
+  margin-top: 10px;
+  font-size: 20px;
+}
+#mainHead{
+  margin-bottom: 20px;
+  font-size: 60px;
+  text-shadow: 2px 2px 2px blue;
+}
